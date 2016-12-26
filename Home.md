@@ -5,7 +5,7 @@ Encoder left:
 * A - to pin 2,
 * B - to pin 8
 
-Encoder right: (here inverse, because the right wheel will rotate in another direction than the other)
+Encoder right: (here inverse, because the right wheel rotates in another direction than the left one)
 * A - to pin 9,
 * B - to pin 3
 
